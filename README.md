@@ -1,77 +1,103 @@
-<h1 align="center">Hi 👋, I'm Amit Dhiman</h1>
-<h3 align="center">A passionate Full Stack Developer</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=amitdhiman5086&label=Profile%20views&color=0e75b6&style=flat" alt="amitdhiman5086" /> </p>
+<img src="./assets/portrait.svg" width="460" alt="Amit Dhiman, drawn in text"/>
 
-## 🚀 Current Work & Experience
+<img src="./assets/wordmark.svg" width="400" alt="dhimxn"/>
 
-- 🔭 **SDE Intern** at **ChaiBuilder** (Jun 2025 – Present) - Contributing to SDK architecture and CI/CD automation
-- 💼 **Former Web Developer Intern** at **Media Jedi** (Feb 2025 – May 2025) - Built APIs and optimized backend performance  
-- 🏢 **Freelance Full Stack Developer** - Delivered projects for MeraNivas and Asquared.ae
+**Amit Dhiman** &nbsp;·&nbsp; Software Engineer at [ChaiBuilder](https://www.chaibuilder.com) &nbsp;·&nbsp; Karnal, India
 
-## 🌟 Featured Projects
+[dhimxn.in](https://dhimxn.in) &nbsp;·&nbsp;
+[resume](https://dhimxn.in/resume) &nbsp;·&nbsp;
+[linkedin](https://www.linkedin.com/in/amitdhiman2004) &nbsp;·&nbsp;
+[email](mailto:work.amit.dhiman@gmail.com)
 
-- 🎯 **[D-Match](https://d-match-frontend.onrender.com)** - Full-stack dating platform with real-time chat using MERN + WebSocket
-- 📝 **[Zoo-Blogs](https://zoo-blog.onrender.com/)** - Feature-rich blog platform with JWT + Google OAuth authentication
-- 🏘️ **[MeraNivas](https://meranivas.com)** - Smart society management system with React Native mobile app
-- 🌐 **[Asquared](https://asquared.ae/)** - Dynamic web platform with responsive UI and smooth animations
+</div>
 
-## 🎓 Education
+<br>
 
-- 🎓 **B.Tech in Computer Science & Engineering** - UIET, MDU (2022-2026) - **CGPA: 8.3**
-- 📚 **Core Subjects:** Data Structures & Algorithms, Operating Systems, Computer Networks, DBMS
-- 💡 **Specializations:** Software Engineering, System Design, Web Application Development
+<a href="https://dhimxn.in"><img src="./assets/hd-about.svg" width="720" alt="01 about"/></a>
 
-## 🌱 Currently Learning & Working On
+I build web apps and the tools other developers build with: React, Next.js and Node.js,
+mostly around headless CMS, visual editors, multi-tenant SaaS and billing.
+I care about fast pages, interactions that feel right, and systems that stay boring under load.
 
-- **Advanced System Design** and **Microservices Architecture**
-- **React Native** for cross-platform mobile development  
-- **DevOps practices** with Docker, AWS, and CI/CD pipelines
-- **TypeScript** for better code maintainability
+<samp>now&nbsp;&nbsp;</samp> Software Engineer at ChaiBuilder, remote. Promoted from intern in May 2026.<br>
+<samp>edu&nbsp;&nbsp;</samp> B.Tech CSE, UIET MDU Rohtak, 2022–2026, CGPA 8.3.
 
-## 💬 Ask me about
+<br>
 
-**Full Stack Development** | **MERN Stack** | **Data Structures & Algorithms** | **System Design** | **React Native** | **API Development**
+<a href="https://dhimxn.in/work-experience"><img src="./assets/hd-experience.svg" width="720" alt="02 experience"/></a>
 
-## 🛠️ Technical Skills
+**ChaiBuilder** &nbsp;·&nbsp; <samp>software engineer</samp> &nbsp;·&nbsp; <samp>may 2026 – now</samp><br>
+Shipped BAY, a multi-site real-estate platform: 11 production homepage templates, a self-serve site wizard, granular RBAC.<br>
+Built a 21-section page builder on Strapi for GDN, and launched ChaiBuilder + Payload CMS as its own product.<br>
+Moved 88 files to Tailwind v4 and put Vitest integration suites around publish, slug migration and page recovery.
 
-**Languages:** JavaScript, TypeScript, C++  
-**Frontend:** React.js, Next.js, HTML5, CSS3, Tailwind CSS, GSAP  
-**Backend:** Node.js, Express.js, RESTful APIs, WebSocket  
-**Databases:** MongoDB, PostgreSQL  
-**Tools & Platforms:** Git/GitHub, VS Code, Docker, AWS, Vercel, Render  
-**Mobile:** React Native  
+**ChaiBuilder** &nbsp;·&nbsp; <samp>software engineer intern</samp> &nbsp;·&nbsp; <samp>jun 2025 – apr 2026</samp><br>
+Worked on the open-source visual builder, [chaibuilder/core](https://github.com/chaibuilder/core): theme imports, design tokens, editor i18n.<br>
+Owned billing across Dodo Payments and Paddle, built the `create-app` CLI, and co-launched ChaiBuilder Pro.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/amitdhiman2004/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" /></a>
-<a href="https://amitdhiman.vercel.app/" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Globe_icon.svg" alt="portfolio" height="40" width="40" /></a>
-<a href="https://instagram.com/myself_amitdhiman" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="myself_amitdhiman" height="30" width="40" /></a>
-<a href="https://discord.gg/amitdhiman123" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="amitdhiman123" height="30" width="40" /></a>
-</p>
+**MeraNivas** &nbsp;·&nbsp; <samp>full stack developer</samp> &nbsp;·&nbsp; <samp>feb 2025 – dec 2025</samp><br>
+Society management for 10+ societies and 500+ residents: RBAC across 4 roles,
+QR-based visitor management, and billing and payments across 6 finance modules.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> 
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> 
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> 
-<a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> 
-<a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> 
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> 
-<a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> 
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> 
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> 
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> 
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-<a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> 
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> 
-<a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> 
-</p>
+**Media Jedi** &nbsp;·&nbsp; <samp>web developer intern</samp> &nbsp;·&nbsp; <samp>feb 2025 – may 2025</samp><br>
+Built a live Rentvine listings widget for 100+ users and cut subscription and order API load time by 35%.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=amitdhiman5086&theme=dark" alt="amitdhiman5086" /></p>
+**Asquared.ae** &nbsp;·&nbsp; <samp>frontend developer</samp> &nbsp;·&nbsp; <samp>nov 2024 – dec 2024</samp><br>
+Figma to React and Next.js with GSAP motion, holding 95+ PageSpeed on every page.
 
----
+**Freelance** &nbsp;·&nbsp; <samp>web developer</samp> &nbsp;·&nbsp; <samp>aug 2024 – feb 2025</samp><br>
+Property sites for Dubai clients on React, Node.js and Vercel, with bulk listing upload.
 
-<p align="center">
-  <i>⭐️ From <a href="https://github.com/amitdhiman5086">amitdhiman5086</a></i>
-</p>
+<br>
+
+<a href="https://dhimxn.in/projects"><img src="./assets/hd-projects.svg" width="720" alt="03 projects"/></a>
+
+**Food delivery, as microservices** &nbsp;·&nbsp; <samp>node.js, rabbitmq, websockets, docker</samp><br>
+Auth, restaurant, rider and admin services. Payments run through RabbitMQ to Stripe and Razorpay,
+and riders stream GPS to customers over WebSockets.
+
+**[D-Match](https://github.com/amitdhiman5086/D-match)** &nbsp;·&nbsp; <samp>mern, jwt</samp> &nbsp;·&nbsp; [live](https://d-match-frontend.onrender.com/)<br>
+Full-stack matching app with JWT auth, bcrypt, validated routes and tuned queries.
+
+**[Zoo-Blogs](https://github.com/amitdhiman5086/mern-blog)** &nbsp;·&nbsp; <samp>mern, redux, oauth</samp> &nbsp;·&nbsp; [live](https://zoo-blog.onrender.com/)<br>
+Blog platform with an admin dashboard, Google sign-in, persisted Redux state and dark mode.
+
+<br>
+
+<a href="https://dhimxn.in/resume"><img src="./assets/hd-stack.svg" width="720" alt="04 stack"/></a>
+
+```text
+languages   typescript  javascript  python  c++
+frontend    react  next.js  tailwind  framer-motion  shadcn/ui
+cms         strapi  payload  chaibuilder
+backend     node.js  express  bun  rest  websockets  rabbitmq
+data        postgresql  mongodb  prisma  drizzle  supabase
+infra       aws  docker  ci/cd  vercel
+```
+
+<br>
+
+<a href="https://github.com/amitdhiman5086"><img src="./assets/hd-activity.svg" width="720" alt="05 activity"/></a>
+
+<img src="./assets/activity.svg" width="720" alt="Contributions, streaks, and the last year drawn as a mountain ridge, one peak per week"/>
+
+<img src="./assets/langs.svg" width="720" alt="Languages across public repositories, by bytes and by repo"/>
+
+<br>
+
+<a href="mailto:work.amit.dhiman@gmail.com"><img src="./assets/hd-say-hi.svg" width="720" alt="06 say hi"/></a>
+
+Open to talking about developer tooling, web architecture and putting AI into real products.
+The fastest way is [email](mailto:work.amit.dhiman@gmail.com). [LinkedIn](https://www.linkedin.com/in/amitdhiman2004) works too.
+
+<br>
+
+<div align="center">
+
+<sub><i>“You have the right to work, but never to the fruit of work.”</i> &nbsp;— Bhagavad Gita 2.47</sub>
+
+<sub>Every graphic here is drawn by <a href="./scripts">scripts/</a> and refreshed daily by <a href="./.github/workflows/refresh.yml">an Action</a>. Nothing loads from a third-party server.</sub>
+
+</div>
