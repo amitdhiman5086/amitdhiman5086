@@ -1,4 +1,4 @@
-<img src="./assets/amit.gif" align="left" width="230" hspace="12" alt="Animated cartoon of Amit Dhiman: he smiles, his sunglasses slide down and he winks"/>
+<img src="./assets/amit.gif" align="left" width="250" alt="Animated cartoon of Amit Dhiman: he smiles, his sunglasses slide down and he winks"/>
 
 <br>
 
