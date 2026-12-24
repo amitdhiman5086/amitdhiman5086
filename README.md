@@ -1,14 +1,13 @@
-<img src="./assets/amit.gif" align="left" width="250" alt="Animated cartoon of Amit Dhiman: he smiles, his sunglasses slide down and he winks"/>
+<img src="./assets/amit-cartoon.gif" align="left" width="250" alt="Animated cartoon of Amit Dhiman: he smiles, his sunglasses slide down and he winks"/>
 
-<br>
+<br><br><br>
 
-<img src="./assets/wordmark.svg" width="400" alt="dhimxn"/>
+**Amit&nbsp;Dhiman**&nbsp;&nbsp;·&nbsp;&nbsp;Software&nbsp;Engineer at [ChaiBuilder](https://www.chaibuilder.com) &nbsp;·&nbsp; Karnal, India
 
-**Amit Dhiman** &nbsp;·&nbsp; Software Engineer at [ChaiBuilder](https://www.chaibuilder.com) &nbsp;·&nbsp; Karnal, India
-
-[dhimxn.in](https://dhimxn.in) &nbsp;·&nbsp; [resume](https://dhimxn.in/resume) &nbsp;·&nbsp; [linkedin](https://www.linkedin.com/in/amitdhiman2004) &nbsp;·&nbsp; [email](mailto:work.amit.dhiman@gmail.com)
+[dhimxn.in](https://dhimxn.in)&nbsp;&nbsp;·&nbsp;&nbsp;[resume](https://dhimxn.in/resume)&nbsp;&nbsp;·&nbsp;&nbsp;[linkedin](https://www.linkedin.com/in/amitdhiman2004)&nbsp;&nbsp;·&nbsp;&nbsp;[email](mailto:work.amit.dhiman@gmail.com)
 
 <br clear="left">
+<br>
 
 <a href="https://dhimxn.in"><img src="./assets/hd-about.svg" width="720" alt="01 about"/></a>
 
