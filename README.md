@@ -1,6 +1,4 @@
-<div align="center">
-
-<img src="./assets/amit.gif" width="280" alt="Animated cartoon of Amit Dhiman: he smiles, his sunglasses slide down and he winks"/>
+<img src="./assets/amit.gif" align="left" width="230" hspace="12" alt="Animated cartoon of Amit Dhiman: he smiles, his sunglasses slide down and he winks"/>
 
 <br>
 
@@ -8,14 +6,9 @@
 
 **Amit Dhiman** &nbsp;·&nbsp; Software Engineer at [ChaiBuilder](https://www.chaibuilder.com) &nbsp;·&nbsp; Karnal, India
 
-[dhimxn.in](https://dhimxn.in) &nbsp;·&nbsp;
-[resume](https://dhimxn.in/resume) &nbsp;·&nbsp;
-[linkedin](https://www.linkedin.com/in/amitdhiman2004) &nbsp;·&nbsp;
-[email](mailto:work.amit.dhiman@gmail.com)
+[dhimxn.in](https://dhimxn.in) &nbsp;·&nbsp; [resume](https://dhimxn.in/resume) &nbsp;·&nbsp; [linkedin](https://www.linkedin.com/in/amitdhiman2004) &nbsp;·&nbsp; [email](mailto:work.amit.dhiman@gmail.com)
 
-</div>
-
-<br>
+<br clear="left">
 
 <a href="https://dhimxn.in"><img src="./assets/hd-about.svg" width="720" alt="01 about"/></a>
 
