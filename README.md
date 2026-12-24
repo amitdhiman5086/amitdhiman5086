@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/portrait.svg" width="460" alt="Amit Dhiman, drawn in text"/>
+<img src="./assets/amit.gif" width="280" alt="Animated cartoon of Amit Dhiman: he smiles, his sunglasses slide down and he winks"/>
 
 <img src="./assets/wordmark.svg" width="400" alt="dhimxn"/>
 
