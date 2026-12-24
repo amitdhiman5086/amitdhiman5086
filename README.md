@@ -2,6 +2,8 @@
 
 <img src="./assets/amit.gif" width="280" alt="Animated cartoon of Amit Dhiman: he smiles, his sunglasses slide down and he winks"/>
 
+<br>
+
 <img src="./assets/wordmark.svg" width="400" alt="dhimxn"/>
 
 **Amit Dhiman** &nbsp;·&nbsp; Software Engineer at [ChaiBuilder](https://www.chaibuilder.com) &nbsp;·&nbsp; Karnal, India
